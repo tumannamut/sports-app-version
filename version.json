@@ -2,21 +2,5 @@
   "version": "0.8.0",
   "build": 8,
   "releaseDate": null,
-  "changes": [],
-  "history": [
-    {
-      "version": "0.7.0",
-      "releaseDate": null,
-      "changes": [
-        "Тестовое описание изменений"
-      ]
-    },
-    {
-      "version": "0.6.0",
-      "releaseDate": null,
-      "changes": [
-        "Тестовое описание изменений"
-      ]
-    }
-  ]
+  "changes": []
 }
