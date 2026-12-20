@@ -3,5 +3,20 @@
   "build": 8,
   "releaseDate": null,
   "changes": [],
-  "history": []
+  "history": [
+    {
+      "version": "0.7.0",
+      "releaseDate": null,
+      "changes": [
+        "Тестовое описание изменений"
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "releaseDate": null,
+      "changes": [
+        "Тестовое описание изменений"
+      ]
+    }
+  ]
 }
