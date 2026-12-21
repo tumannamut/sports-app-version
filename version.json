@@ -1,9 +1,9 @@
 {
-  "version": "0.9.2",
-  "build": 11,
+  "version": "0.9.3",
+  "build": 12,
   "releaseDate": "21.12.2026",
   "changes": [
-    "Проверка"
+    "В подраздел 'Применяемое вооружение' добавлены АК-200 и АК-205"
   ],
-  "updatePageUrl": "https://disk.yandex.ru/d/gvfRQt9Eeosv2A"
+  "updatePageUrl": "https://disk.yandex.ru/d/A6asimnlFZHBEQ"
 }
